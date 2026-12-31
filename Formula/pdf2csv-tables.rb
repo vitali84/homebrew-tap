@@ -1,20 +1,20 @@
 class Pdf2csvTables < Formula
   desc "Fast, lightweight, standalone Rust CLI for extracting tables from PDFs and images into CSVs"
   homepage "https://github.com/vitali84/pdf-to-csv-table-extractor-rust"
-  version "0.2.0"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vitali84/pdf-to-csv-table-extractor-rust/releases/download/v0.2.0/pdf2csv-tables-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ee650eddd1c0f907bf83a8c89e96ba5b4df2b3c8f5e826b63f4690491048ebb4"
+      url "https://github.com/vitali84/pdf-to-csv-table-extractor-rust/releases/download/v0.2.2/pdf2csv-tables-v0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "3f2c86a9611293af586cd4d1b5be0debbd1ce76367a9dce34455b8630e605b9a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/vitali84/pdf-to-csv-table-extractor-rust/releases/download/v0.2.0/pdf2csv-tables-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fa96fc61e00d2dbdca32301365ebf14a57e780722f94fd77c14568d82afb27fd"
+      url "https://github.com/vitali84/pdf-to-csv-table-extractor-rust/releases/download/v0.2.2/pdf2csv-tables-v0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d0b84d4b6e59401477c6e4b3863789e0410245af58d6d054d7e17d61275c1e96"
     end
   end
 
